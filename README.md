@@ -1,0 +1,2 @@
+# clipsense
+clipping viral videos
